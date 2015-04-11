@@ -58,4 +58,4 @@ module.exports = function(grunt){
 これでLive Reloadが利用可能になりました。  
 後はブラウザ側のアドオンのアイコンをぽちっと押してあげるだけです。  
 
-[Live Reloadを使ってみる](https://github.com/official-blue-inc/studying_grunt/wiki/Live-Reload%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B)
+[Live Reloadを使ってみる](https://github.com/official-blue-inc/grunt-curriculum/wiki/Live-Reload%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B)
