@@ -76,4 +76,4 @@ module.exports = function(grunt){
 
 次はjavascriptを圧縮する、grunt-contrib-uglifyの使用方法です。  
 
-[javascriptを圧縮してみる]()
+[javascriptを圧縮してみる](https://github.com/official-blue-inc/grunt-curriculum/wiki/javascript%E3%82%92%E5%9C%A7%E7%B8%AE%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B)
