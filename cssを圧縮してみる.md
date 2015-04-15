@@ -69,4 +69,4 @@ module.exports = function(grunt){
 
 次はjavascriptを結合する、grunt-contrib-concatの使用方法です。  
 
-[javascriptを結合してみる](https://github.com/official-blue-inc/grunt-curriculum/wiki/Live-Reload%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B)
+[javascriptを結合してみる](https://github.com/official-blue-inc/grunt-curriculum/wiki/javascript%E3%82%92%E7%B5%90%E5%90%88%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B)
