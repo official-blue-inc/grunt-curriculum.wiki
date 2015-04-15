@@ -115,4 +115,4 @@ uglifyの中でoptionsを定義しているだけですね。
 
 次はjavascriptの構文チェックをしてくれる、jshintの使い方です。  
 
-[javascriptを圧縮してみる](https://github.com/official-blue-inc/git-curriculum/wiki/javascript%E3%82%92%E5%9C%A7%E7%B8%AE%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B)
+[javascriptを圧縮してみる](https://github.com/official-blue-inc/grunt-curriculum/wiki/javascript%E3%82%92%E5%9C%A7%E7%B8%AE%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B)

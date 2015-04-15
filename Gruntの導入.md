@@ -125,4 +125,4 @@ watchで設定しているファイルの監視(ここではhtmlファイルの�
 次は、ファイルに変更があった際に自動でブラウザを更新する機能、  
 **Live Reload**について説明します。  
 
-[Live Reloadを使ってみる](https://github.com/official-blue-inc/git-curriculum/wiki/Live-Reload%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B)
+[Live Reloadを使ってみる](https://github.com/official-blue-inc/grunt-curriculum/wiki/Live-Reload%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B)
