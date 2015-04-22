@@ -71,7 +71,8 @@ $ npm install grunt-contrib-connect grunt-contrib-watch --save-dev
 ```  
 
 ###3.Gruntfile.jsを作成  
-Gruntfile.jsとは、Gruntの設定を行うjsファイルです。  
+Gruntfile.jsとは、Gruntの設定を行うjsファイルです。 
+このファイルもpackage.jsonと同じフォルダに設置して下さい。 
 
 ***Gruntfile.jsの構成***  
 
