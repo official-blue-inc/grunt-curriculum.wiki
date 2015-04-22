@@ -29,8 +29,7 @@ $ open ~/.bash_profile
 以下を記述し保存して下さい。
 
 ```
-[[ -s /Users/ユーザ名/.nvm/nvm.sh ]] && . /Users/ユーザ名
-/.nvm/nvm.sh
+[[ -s /Users/ユーザ名/.nvm/nvm.sh ]] && . /Users/ユーザ名/.nvm/nvm.sh
 nvm use default
 npm_dir=${NVM_PATH}_modules
 export NODE_PATH=$npm_dir
