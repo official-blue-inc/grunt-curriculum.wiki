@@ -15,7 +15,7 @@ nvmをインストールするには以下のコマンドをターミナルか�
 $ git clone git://github.com/creationix/nvm.git ~/.nvm
 ```  
 
-***nvmコマンドにパスを通す***
+***nvmコマンドにパスを通す***  
 上記のコマンドを実行しただけではまだnvmコマンドを使用することは出来ません。  
 このままだといわゆるパスが通っていない状態なので、  
 パスを通してターミナルにnvmコマンドの場所を教えてあげましょう。  
@@ -29,7 +29,8 @@ $ open ~/.bash_profile
 以下を記述し保存して下さい。
 
 ```
-~/.nvm/nvm.sh ]] && . ~/.nvm/nvm.sh
+[[ -s /Users/ユーザ名/.nvm/nvm.sh ]] && . /Users/ユーザ名
+/.nvm/nvm.sh
 nvm use default
 npm_dir=${NVM_PATH}_modules
 export NODE_PATH=$npm_dir
