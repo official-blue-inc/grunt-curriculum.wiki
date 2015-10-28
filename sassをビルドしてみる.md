@@ -46,4 +46,4 @@ grunt sassで実行です。
 
 次はcompassを用いてコンパイルしてみましょう。  
 
-[compassを使ってビルドしてみる](https://github.com/official-blue-inc/grunt-curriculum/wiki/compass%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B)
+[compassを使ってビルドしてみる](compassを使ってビルドしてみる)
