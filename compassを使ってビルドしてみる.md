@@ -54,4 +54,4 @@ compassってなに？config.rbってなんなの？という方はもう一度s
 
 次は独自のタスクを作ってみましょう。  
 
-[タスクを作ってみる](https://github.com/official-blue-inc/grunt-curriculum/wiki/%E3%82%BF%E3%82%B9%E3%82%AF%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B)
+[タスクを作ってみる](タスクを作ってみる)
