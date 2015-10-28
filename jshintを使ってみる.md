@@ -88,6 +88,6 @@ grunt jshintで起動です。
 以上です。  
 
 
-次はSASSをビルドしてくれる、grunt-contrib-sassの使い方です。  
+次はSassをビルドしてくれる、grunt-contrib-sassの使い方です。  
 
-[sassをビルドしてみる](https://github.com/official-blue-inc/grunt-curriculum/wiki/sass%E3%82%92%E3%83%93%E3%83%AB%E3%83%89%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B)
+[sassをビルドしてみる](sassをビルドしてみる)
